@@ -1,7 +1,7 @@
 {
   "packageName": "com.secretscanner",
   "displayName": "SecretSifter",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "minBurpVersion": "2024.7",
   "extensionClass": "com.secretscanner.SecretScannerExtension",
   "description": "Passive and active secret-detection extension for Burp Suite. Detects exposed API keys, credentials, PII, JWTs, and connection strings in HTTP and WebSocket traffic using 150+ anchored vendor token rules, 270+ context-gated rules, entropy-based heuristics, and a Bulk Scan tab with CSV, HTML, JSON and SARIF report export.",
